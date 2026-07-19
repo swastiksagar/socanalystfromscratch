@@ -3,9 +3,9 @@
 
 <h3 align="left">SOC Analyst from Scratch</h3>
 
-<img width="" height="337" alt="image" src="https://github.com/user-attachments/assets/94d61b59-830f-41c9-9f04-de7507904b53" /><br>
-
 <p align="left">A free, open curriculum for Security Operations Center analysts, built as a single self-contained reference site.</p>
+
+<img width="" height="337" alt="image" src="https://github.com/user-attachments/assets/94d61b59-830f-41c9-9f04-de7507904b53" /><br>
 
 <div align="left"> <h3>Description</h3></div>
  
