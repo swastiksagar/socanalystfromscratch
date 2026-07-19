@@ -1,10 +1,9 @@
 <div align="middle">
 <img width="" height="240" alt="soc-analyst-from-scratch-banner (1)" src="https://github.com/user-attachments/assets/d0045156-748d-4741-8eec-2e34c0c2fc57" /></div>
 
-
 <h3 align="left">SOC Analyst from Scratch</h3>
 
-<img width="" height="323" alt="Screenshot 2026-07-19 201123" src="https://github.com/user-attachments/assets/df9387bc-8047-4032-955e-ebb1211b58dc" /><br>
+<img width="" height="337" alt="image" src="https://github.com/user-attachments/assets/94d61b59-830f-41c9-9f04-de7507904b53" /><br>
 
 <p align="left">A free, open curriculum for Security Operations Center analysts, built as a single self-contained reference site.</p>
 
@@ -19,7 +18,6 @@ This project is a free, open curriculum that documents everything a Security Ope
  
 *The project is lightweight and runs entirely in a browser with no dependencies beyond two Google Fonts, making it suitable for students, self-taught analysts, and working professionals who want a single reference they can keep coming back to.*
 
- 
 <div align="left"> <h3>Objectives</h3></div>
  
 ⦁ Structured **96 lessons** across three tiers and a career track, mapped to how SOCs actually promote analysts.  
@@ -30,8 +28,6 @@ This project is a free, open curriculum that documents everything a Security Ope
 ⦁ Mapped a five-stage **roadmap** and a **certification order** alongside the curriculum, so the site doubles as a study plan.  
  
 <div align="left"> <h3>Tools & Technologies</h3></div>
- 
-
  
 | Tool / Technology              | Purpose                                                                 |
 | ------------------------------- | ------------------------------------------------------------------------ |
@@ -44,7 +40,6 @@ This project is a free, open curriculum that documents everything a Security Ope
 The curriculum content itself references the tools a working SOC actually uses day to day, including ***Splunk, Wazuh, Elastic/ELK, Microsoft Sentinel, CrowdStrike Falcon, Wireshark, Zeek, Suricata/Snort, Nessus, Qualys, MISP, TheHive/Cortex, VirusTotal, Volatility, Ghidra, Sigma, YARA, Atomic Red Team***, and ***the MITRE ATT&CK Navigator***.
  
 <div align="left"> <h3>Site Structure</h3></div>
- 
  
 ```bash
 +----------------------------------------------------------+
@@ -70,7 +65,6 @@ Every lesson row expands independently and every tier accordion tracks its own o
  
 <div align="left"> <h3>Curriculum Overview</h3></div>
 
- 
 ⦁ **Tier 1 - Triage & Fundamentals** *(32 lessons)*  
 Networking Fundamentals, Operating System Internals, Security Fundamentals, Intro to SIEM & Log Analysis, Alert Triage Workflow, Phishing & Email Analysis, Malware Concepts.
  
@@ -93,14 +87,11 @@ Each lesson is tagged **`Learn`, `Lab`, or `Build`** and opens into three parts:
 ⦁ **Months 9-14:** Hunting & detection engineering - work through Tier 3, pass GCIH, publish real Sigma/YARA rules.  
 ⦁ **Months 14+:** Specialize & grow - pick forensics, threat intel, or governance as a specialty and move into Tier 2/3.  
 
-
 > [!NOTE]
 > The roadmap is a self-paced guide, not a fixed schedule.
 > Adjust the timeline to the hours you actually have available - the order of tiers matters more than the calendar.
 
-
 <div align="left"> <h3>Cheatsheet</h3></div>
- 
  
 Nine quick-reference cards covering the things an analyst looks up constantly during the first few months on shift:  
 
@@ -122,10 +113,8 @@ Five scenarios, each expandable into a five-to-seven step walkthrough from detec
 ⦁ Malware Detected on an Endpoint  
 ⦁ Unusual Outbound Data Transfer  
 
-
 > [!TIP]
 > These are starting templates. Thresholds, tool names, and escalation paths should be adapted to whatever SIEM, EDR, and ticketing stack your own environment actually runs.
-
 
 <div align="left"> <h3>Running Locally</h3></div>
 
