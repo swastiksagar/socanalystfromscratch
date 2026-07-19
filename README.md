@@ -3,7 +3,9 @@
 
 
 <h3 align="left">SOC Analyst from Scratch</h3>
- 
+
+<img width="" height="323" alt="Screenshot 2026-07-19 201123" src="https://github.com/user-attachments/assets/df9387bc-8047-4032-955e-ebb1211b58dc" /><br>
+
 <p align="left">A free, open curriculum for Security Operations Center analysts, built as a single self-contained reference site.</p>
 
 <div align="left"> <h3>Description</h3></div>
@@ -127,13 +129,13 @@ Five scenarios, each expandable into a five-to-seven step walkthrough from detec
 
 <div align="left"> <h3>Running Locally</h3></div>
 
-⦁ Clone the repository:  
+⦁ Clone the repository :  
  
 ```bash
 git clone https://github.com/swastiksagar/socanalystfromscratch.git
 ```
  
-⦁ Open the site directly in a browser:  
+⦁ Open the site directly in a browser :  
  
 ```bash
 cd socanalystfromscratch
