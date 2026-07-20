@@ -5,10 +5,8 @@
 
 <p align="left">A free, open curriculum for Security Operations Center analysts, built as a single self-contained reference site.</p>
 
-<img width="" height="337" alt="image" src="https://github.com/user-attachments/assets/94d61b59-830f-41c9-9f04-de7507904b53" /><br>
-
 <div align="left"> <h3>Description</h3></div>
- 
+
 This project is a free, open curriculum that documents everything a Security Operations Center analyst needs to know, organized the way real SOCs actually staff people rather than as a random list of topics. It is built as a single self-contained HTML site so it can be opened offline, forked, and run on your own machine without a build step or a server. The curriculum is designed for self-paced learning, portfolio building, and interview preparation, covering use cases such as:  
 
 ⦁ Tier 1 alert triage and escalation workflow  
@@ -77,7 +75,7 @@ Threat Hunting, Detection Engineering, Adversary Emulation & Purple Teaming, Adv
 ⦁ **Career - Homelabs, Certifications & Getting Hired** *(8 lessons)*  
 Portfolio & Job Search: homelab design, documentation, publishing detections, reading job postings, resume writing, mock interviews, and choosing between MSSP and in-house paths.
  
-Each lesson is tagged **`Learn`, `Lab`, or `Build`** and opens into three parts: the explanation, a *why it matters* callout, and a breakdown table of every specific term the lesson names.
+Each lesson is tagged **Learn**, **Lab**, or **Build** and opens into three parts: the explanation, a *why it matters* callout, and a breakdown table of every specific term the lesson names.
  
 <div align="left"> <h3>Roadmap</h3></div>
  
